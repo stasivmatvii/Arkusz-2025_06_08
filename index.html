@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Smoki</title>
+<link rel="stylesheet" href="style.css">
+<script src="skript.js"></script>
+</head>
+
+<body>
+
+<header>
+<h2>Poznaj smoki!</h2>
+</header>
+
+<nav>
+
+<div id="blok1" onclick="pokazSekcje('sekcja1')">Baza</div>
+<div id="blok2" onclick="pokazSekcje('sekcja2')">Opisy</div>
+<div id="blok3" onclick="pokazSekcje('sekcja3')">Galeria</div>
+
+</nav>
+
+<main>
+
+<section id="sekcja1">
+
+<h3>Baza Smoków</h3>
+
+<form onsubmit="szukajSmoka(); return false;">
+
+<select id="listaSmokow">
+<option>Smok czerwony</option>
+<option>Smok wielki</option>
+<option>Skrzydlaty łaciaty</option>
+</select>
+
+<input type="submit" value="Szukaj">
+
+</form>
+
+<table id="tabela">
+
+<tr>
+<th>Nazwa</th>
+<th>Długość</th>
+<th>Szerokość</th>
+</tr>
+
+</table>
+
+</section>
+
+<section id="sekcja2">
+
+<h3>Opisy smoków</h3>
+
+<dl>
+
+<dt>Smok czerwony</dt>
+<dd>Najbardziej agresywny smok ziejący ogniem</dd>
+
+<dt>Smok wielki</dt>
+<dd>Ogromny smok zamieszkujący góry</dd>
+
+<dt>Skrzydlaty łaciaty</dt>
+<dd>Rzadki gatunek o charakterystycznych plamach</dd>
+
+</dl>
+
+</section>
+
+<section id="sekcja3">
+
+<h3>Galeria</h3>
+
+<img src="smok1.png" alt="Smok czerwony">
+<img src="smok2.png" alt="Smok wielki">
+<img src="smok3.png" alt="Skrzydlaty łaciaty">
+
+</section>
+
+</main>
+
+<footer>
+<p>Stronę opracował: Matvii Stasiv</p>
+</footer>
+
+</body>
+</html>
